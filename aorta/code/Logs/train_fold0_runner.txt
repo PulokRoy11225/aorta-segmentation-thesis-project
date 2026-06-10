@@ -1,0 +1,6 @@
+Using GPU 0
+Epoch 1 Step 0/79 | loss=0.704736 L1=0.423932 Dice=0.985540
+Epoch 1 average loss: 0.517847
+Epoch 2 Step 0/79 | loss=0.539727 L1=0.165335 Dice=0.914119
+Epoch 2 average loss: 0.380532
+Training loop finished.

@@ -1,0 +1,13 @@
+saved_models/
+__pycache__/
+*.log
+.cache/
+miniconda/
+logs/
+aorta/cbDice/
+aorta/code/project_complete_backup.tar.gz
+aorta/clean_dataset/
+aorta/code/saved_models/
+nnunet/
+aorta/code_backup.tar.gz
+*.nii.gz

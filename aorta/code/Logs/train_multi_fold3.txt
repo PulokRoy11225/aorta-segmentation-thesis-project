@@ -1,0 +1,182 @@
+Using GPU 0
+Epoch 1 Step 0/79 | loss=0.804427 L1=0.650900 Dice=0.957955
+Epoch 1 average loss: 0.507879
+Epoch 2 Step 0/79 | loss=0.443573 L1=0.149149 Dice=0.737996
+Epoch 2 average loss: 0.344021
+Epoch 3 Step 0/79 | loss=0.506753 L1=0.151590 Dice=0.861916
+Epoch 3 average loss: 0.252552
+Epoch 4 Step 0/79 | loss=0.468130 L1=0.149820 Dice=0.786441
+Epoch 4 average loss: 0.249410
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_4.pth.tar
+Epoch 5 Step 0/79 | loss=0.305845 L1=0.146721 Dice=0.464969
+Epoch 5 average loss: 0.219955
+Epoch 6 Step 0/79 | loss=0.331407 L1=0.148825 Dice=0.513989
+Epoch 6 average loss: 0.199375
+Epoch 7 Step 0/79 | loss=0.256155 L1=0.149572 Dice=0.362739
+Epoch 7 average loss: 0.179123
+Epoch 8 Step 0/79 | loss=0.273793 L1=0.150237 Dice=0.397350
+Epoch 8 average loss: 0.176089
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_8.pth.tar
+Epoch 9 Step 0/79 | loss=0.238874 L1=0.142850 Dice=0.334898
+Epoch 9 average loss: 0.171720
+Epoch 10 Step 0/79 | loss=0.240463 L1=0.147012 Dice=0.333914
+Epoch 10 average loss: 0.156959
+Epoch 11 Step 0/79 | loss=0.223682 L1=0.135019 Dice=0.312344
+Epoch 11 average loss: 0.144741
+Epoch 12 Step 0/79 | loss=0.228284 L1=0.134191 Dice=0.322377
+Epoch 12 average loss: 0.135609
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_12.pth.tar
+Epoch 13 Step 0/79 | loss=0.184202 L1=0.127064 Dice=0.241341
+Epoch 13 average loss: 0.126261
+Epoch 14 Step 0/79 | loss=0.152743 L1=0.125213 Dice=0.180274
+Epoch 14 average loss: 0.121419
+Epoch 15 Step 0/79 | loss=0.153269 L1=0.118020 Dice=0.188518
+Epoch 15 average loss: 0.116892
+Epoch 16 Step 0/79 | loss=0.145189 L1=0.120845 Dice=0.169533
+Epoch 16 average loss: 0.111278
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_16.pth.tar
+Epoch 17 Step 0/79 | loss=0.130354 L1=0.109890 Dice=0.150819
+Epoch 17 average loss: 0.128945
+Epoch 18 Step 0/79 | loss=0.263234 L1=0.118889 Dice=0.407579
+Epoch 18 average loss: 0.134354
+Epoch 19 Step 0/79 | loss=0.176478 L1=0.119920 Dice=0.233037
+Epoch 19 average loss: 0.111043
+Epoch 20 Step 0/79 | loss=0.137770 L1=0.113591 Dice=0.161949
+Epoch 20 average loss: 0.104588
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_20.pth.tar
+Epoch 21 Step 0/79 | loss=0.166713 L1=0.108061 Dice=0.225365
+Epoch 21 average loss: 0.103411
+Epoch 22 Step 0/79 | loss=0.142180 L1=0.106907 Dice=0.177454
+Epoch 22 average loss: 0.098475
+Epoch 23 Step 0/79 | loss=0.121865 L1=0.101889 Dice=0.141841
+Epoch 23 average loss: 0.094674
+Epoch 24 Step 0/79 | loss=0.120285 L1=0.099425 Dice=0.141145
+Epoch 24 average loss: 0.090067
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_24.pth.tar
+Epoch 25 Step 0/79 | loss=0.113857 L1=0.093013 Dice=0.134701
+Epoch 25 average loss: 0.088621
+Epoch 26 Step 0/79 | loss=0.100735 L1=0.088897 Dice=0.112573
+Epoch 26 average loss: 0.084867
+Epoch 27 Step 0/79 | loss=0.094913 L1=0.084474 Dice=0.105352
+Epoch 27 average loss: 0.082604
+Epoch 28 Step 0/79 | loss=0.092190 L1=0.082060 Dice=0.102320
+Epoch 28 average loss: 0.081187
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_28.pth.tar
+Epoch 29 Step 0/79 | loss=0.087006 L1=0.079444 Dice=0.094568
+Epoch 29 average loss: 0.079736
+Epoch 30 Step 0/79 | loss=0.081711 L1=0.077047 Dice=0.086376
+Epoch 30 average loss: 0.077331
+Epoch 31 Step 0/79 | loss=0.077615 L1=0.074057 Dice=0.081172
+Epoch 31 average loss: 0.077119
+Epoch 32 Step 0/79 | loss=0.077030 L1=0.073641 Dice=0.080418
+Epoch 32 average loss: 0.074945
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_32.pth.tar
+Epoch 33 Step 0/79 | loss=0.079459 L1=0.071051 Dice=0.087867
+Epoch 33 average loss: 0.076057
+Epoch 34 Step 0/79 | loss=0.076797 L1=0.069854 Dice=0.083739
+Epoch 34 average loss: 0.072986
+Epoch 35 Step 0/79 | loss=0.069965 L1=0.068914 Dice=0.071015
+Epoch 35 average loss: 0.071093
+Epoch 36 Step 0/79 | loss=0.075792 L1=0.068392 Dice=0.083193
+Epoch 36 average loss: 0.071051
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_36.pth.tar
+Epoch 37 Step 0/79 | loss=0.072082 L1=0.067260 Dice=0.076905
+Epoch 37 average loss: 0.070036
+Epoch 38 Step 0/79 | loss=0.068630 L1=0.066423 Dice=0.070836
+Epoch 38 average loss: 0.068887
+Epoch 39 Step 0/79 | loss=0.070913 L1=0.067359 Dice=0.074468
+Epoch 39 average loss: 0.068449
+Epoch 40 Step 0/79 | loss=0.064324 L1=0.062435 Dice=0.066213
+Epoch 40 average loss: 0.067175
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_40.pth.tar
+Epoch 41 Step 0/79 | loss=0.064545 L1=0.065186 Dice=0.063903
+Epoch 41 average loss: 0.066067
+Epoch 42 Step 0/79 | loss=0.062530 L1=0.062517 Dice=0.062544
+Epoch 42 average loss: 0.065205
+Epoch 43 Step 0/79 | loss=0.058596 L1=0.059235 Dice=0.057956
+Epoch 43 average loss: 0.064904
+Epoch 44 Step 0/79 | loss=0.065107 L1=0.064895 Dice=0.065320
+Epoch 44 average loss: 0.064125
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_44.pth.tar
+Epoch 45 Step 0/79 | loss=0.058257 L1=0.059239 Dice=0.057276
+Epoch 45 average loss: 0.064069
+Epoch 46 Step 0/79 | loss=0.055882 L1=0.060931 Dice=0.050833
+Epoch 46 average loss: 0.062343
+Epoch 47 Step 0/79 | loss=0.054309 L1=0.059895 Dice=0.048723
+Epoch 47 average loss: 0.062028
+Epoch 48 Step 0/79 | loss=0.056453 L1=0.057671 Dice=0.055234
+Epoch 48 average loss: 0.060666
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_48.pth.tar
+Epoch 49 Step 0/79 | loss=0.051309 L1=0.055712 Dice=0.046905
+Epoch 49 average loss: 0.060111
+Epoch 50 Step 0/79 | loss=0.050972 L1=0.056506 Dice=0.045439
+Epoch 50 average loss: 0.059295
+Epoch 51 Step 0/79 | loss=0.051458 L1=0.055066 Dice=0.047849
+Epoch 51 average loss: 0.057946
+Epoch 52 Step 0/79 | loss=0.049904 L1=0.055319 Dice=0.044490
+Epoch 52 average loss: 0.056791
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_52.pth.tar
+Epoch 53 Step 0/79 | loss=0.048159 L1=0.051743 Dice=0.044575
+Epoch 53 average loss: 0.056321
+Epoch 54 Step 0/79 | loss=0.047899 L1=0.052290 Dice=0.043508
+Epoch 54 average loss: 0.057037
+Epoch 55 Step 0/79 | loss=0.048954 L1=0.050431 Dice=0.047477
+Epoch 55 average loss: 0.056219
+Epoch 56 Step 0/79 | loss=0.049017 L1=0.051416 Dice=0.046617
+Epoch 56 average loss: 0.056720
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_56.pth.tar
+Epoch 57 Step 0/79 | loss=0.048289 L1=0.052881 Dice=0.043697
+Epoch 57 average loss: 0.056852
+Epoch 58 Step 0/79 | loss=0.047617 L1=0.053267 Dice=0.041966
+Epoch 58 average loss: 0.057006
+Epoch 59 Step 0/79 | loss=0.050800 L1=0.056198 Dice=0.045402
+Epoch 59 average loss: 0.055927
+Epoch 60 Step 0/79 | loss=0.054254 L1=0.059936 Dice=0.048572
+Epoch 60 average loss: 0.055197
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_60.pth.tar
+Epoch 61 Step 0/79 | loss=0.053532 L1=0.059857 Dice=0.047206
+Epoch 61 average loss: 0.054405
+Epoch 62 Step 0/79 | loss=0.053980 L1=0.060481 Dice=0.047478
+Epoch 62 average loss: 0.053770
+Epoch 63 Step 0/79 | loss=0.050198 L1=0.057765 Dice=0.042631
+Epoch 63 average loss: 0.052998
+Epoch 64 Step 0/79 | loss=0.051900 L1=0.057971 Dice=0.045829
+Epoch 64 average loss: 0.052824
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_64.pth.tar
+Epoch 65 Step 0/79 | loss=0.051777 L1=0.058538 Dice=0.045016
+Epoch 65 average loss: 0.052523
+Epoch 66 Step 0/79 | loss=0.053312 L1=0.059477 Dice=0.047147
+Epoch 66 average loss: 0.052562
+Epoch 67 Step 0/79 | loss=0.051432 L1=0.059189 Dice=0.043675
+Epoch 67 average loss: 0.052425
+Epoch 68 Step 0/79 | loss=0.048785 L1=0.056386 Dice=0.041184
+Epoch 68 average loss: 0.052141
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_68.pth.tar
+Epoch 69 Step 0/79 | loss=0.045860 L1=0.053282 Dice=0.038438
+Epoch 69 average loss: 0.051191
+Epoch 70 Step 0/79 | loss=0.044703 L1=0.051547 Dice=0.037860
+Epoch 70 average loss: 0.050661
+Epoch 71 Step 0/79 | loss=0.043868 L1=0.050329 Dice=0.037407
+Epoch 71 average loss: 0.050374
+Epoch 72 Step 0/79 | loss=0.043253 L1=0.049175 Dice=0.037331
+Epoch 72 average loss: 0.050000
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_72.pth.tar
+Epoch 73 Step 0/79 | loss=0.042780 L1=0.048497 Dice=0.037063
+Epoch 73 average loss: 0.049939
+Epoch 74 Step 0/79 | loss=0.042169 L1=0.047392 Dice=0.036947
+Epoch 74 average loss: 0.049982
+Epoch 75 Step 0/79 | loss=0.041678 L1=0.045799 Dice=0.037557
+Epoch 75 average loss: 0.049929
+Epoch 76 Step 0/79 | loss=0.041569 L1=0.044461 Dice=0.038676
+Epoch 76 average loss: 0.049501
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_76.pth.tar
+Epoch 77 Step 0/79 | loss=0.041517 L1=0.043550 Dice=0.039484
+Epoch 77 average loss: 0.049146
+Epoch 78 Step 0/79 | loss=0.041527 L1=0.043188 Dice=0.039866
+Epoch 78 average loss: 0.048931
+Epoch 79 Step 0/79 | loss=0.041481 L1=0.043031 Dice=0.039931
+Epoch 79 average loss: 0.048806
+Epoch 80 Step 0/79 | loss=0.041457 L1=0.042957 Dice=0.039956
+Epoch 80 average loss: 0.048746
+Model is saved at  /home/luoyi/proj/aorta/code/saved_models/MultiHead_fold3/checkpoint/checkpoint_AO/1_160_160/epoch_80.pth.tar
+Training loop finished.
